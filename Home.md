@@ -1,6 +1,6 @@
 ARRANGE PROJECT DIRECTORY LIKE THIS:  
 BASE_DIR = /media/anjie/cxn  
-* 1. [BASE_DIR]/facenet  
+* [BASE_DIR]/facenet  
 * [BASE_DIR]/datasets  
         -----lfw  
         -----lfw_mtcnnpy_160  
