@@ -1,10 +1,10 @@
 ARRANGE PROJECT DIRECTORY LIKE THIS:  
 BASE_DIR = /media/anjie/cxn  
-[BASE_DIR]/facenet  
-[BASE_DIR]/datasets  
-        --lfw  
-        --lfw_mtcnnpy_160  
-[BASE_DIR]/models/facenet  
+* 1. [BASE_DIR]/facenet  
+* [BASE_DIR]/datasets  
+        -----lfw  
+        -----lfw_mtcnnpy_160  
+* [BASE_DIR]/models/facenet  
 
 1. align training data  
 cd /media/anjie/cxn  
