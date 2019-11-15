@@ -1,5 +1,5 @@
 CODE UPDATES:  
-change deprecated scipy.misc to imageio for reading and saving image data.  
+* change deprecated scipy.misc to imageio for reading and saving image data.  
 
 ARRANGE PROJECT DIRECTORY LIKE THIS:  
 BASE_DIR = /media/anjie/cxn  
